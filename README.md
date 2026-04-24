@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Emanuel 👋
 
-<!--
-**ipEmanuel/ipEmanuel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack (.NET) enfocado en construir aplicaciones web con C#, ASP.NET y SQL Server.
 
-Here are some ideas to get you started:
+## Tecnologías
+- C#
+- ASP.NET Core
+- SQL Server
+- HTML, CSS, JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyecto destacado
+🔹 Sistema de Gestión de Clientes (CAPATUR)  
+Aplicación web con autenticación y base de datos desarrollada para un caso real.
+
+## Actualmente
+- Buscando mi primera oportunidad como desarrollador
+- Mejorando habilidades en desarrollo web y backend
